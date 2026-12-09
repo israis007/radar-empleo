@@ -1,0 +1,980 @@
+{
+  "version_esquema": 1,
+  "fecha_verificacion": "2026-12-09",
+  "descripcion": "Catálogo de portales de empleo de TI y desarrollo, priorizando trabajo remoto y oportunidades en español. No es una lista de vacantes.",
+  "preferencias": {
+    "pais_desde_el_que_se_trabaja": "MX",
+    "modalidad": "remoto",
+    "idioma_prioritario": "es",
+    "sectores": [
+      "desarrollo de software",
+      "tecnologías de la información"
+    ],
+    "terminos_es": [
+      "desarrollador de software",
+      "desarrollador Android",
+      "programador Kotlin",
+      "teletrabajo",
+      "remoto LATAM",
+      "desde México"
+    ],
+    "terminos_en": [
+      "software engineer",
+      "senior Android engineer",
+      "Kotlin",
+      "remote Mexico",
+      "remote LATAM",
+      "worldwide",
+      "Spanish bilingual"
+    ]
+  },
+  "criterios": [
+    "La prioridad indica utilidad para esta búsqueda, no tráfico ni cuota de mercado.",
+    "Idiomas orientativos; el idioma de la entrevista o del trabajo depende de cada vacante.",
+    "El mercado del portal no indica dónde puede residir el candidato. Buscar México, LATAM o worldwide y verificar que incluya México.",
+    "En EE. UU. y Canadá predominan anuncios en inglés; en Canadá también hay francés. Remote no implica contratación internacional.",
+    "Revisar idioma, residencia, contrato, moneda y sueldo antes de postular. Confirmar vigencia en la página de la empresa si el portal agrega ofertas."
+  ],
+  "mercados": [
+    {
+      "codigo": "MX",
+      "pais": "México",
+      "portales_recomendados": [
+        "hireline-mx",
+        "occ-mx",
+        "ct-mx",
+        "indeed-mx",
+        "get-on-board",
+        "talentosy",
+        "smart-ikea-mx",
+        "smart-walmart-mx",
+        "smart-bosch-mx"
+      ]
+    },
+    {
+      "codigo": "US",
+      "pais": "Estados Unidos",
+      "portales_recomendados": [
+        "devengine",
+        "dice",
+        "builtin",
+        "wwr"
+      ]
+    },
+    {
+      "codigo": "CA",
+      "pais": "Canadá",
+      "portales_recomendados": [
+        "devengine",
+        "job-bank-ca",
+        "indeed-ca"
+      ]
+    },
+    {
+      "codigo": "ES",
+      "pais": "España",
+      "portales_recomendados": [
+        "tecnoempleo",
+        "manfred",
+        "infojobs-es"
+      ]
+    },
+    {
+      "codigo": "CO",
+      "pais": "Colombia",
+      "portales_recomendados": [
+        "get-on-board",
+        "elempleo-co",
+        "ct-co",
+        "torre"
+      ]
+    },
+    {
+      "codigo": "PE",
+      "pais": "Perú",
+      "portales_recomendados": [
+        "get-on-board",
+        "ct-pe",
+        "bumeran-pe",
+        "laborum-pe"
+      ]
+    },
+    {
+      "codigo": "AR",
+      "pais": "Argentina",
+      "portales_recomendados": [
+        "get-on-board",
+        "bumeran-ar",
+        "zonajobs-ar",
+        "ct-ar"
+      ]
+    },
+    {
+      "codigo": "HN",
+      "pais": "Honduras",
+      "portales_recomendados": [
+        "tecoloco-hn",
+        "ct-hn",
+        "torre",
+        "linkedin"
+      ]
+    },
+    {
+      "codigo": "GT",
+      "pais": "Guatemala",
+      "portales_recomendados": [
+        "tecoloco-gt",
+        "transdoc-gt",
+        "ct-gt",
+        "get-on-board"
+      ]
+    },
+    {
+      "codigo": "CL",
+      "pais": "Chile",
+      "portales_recomendados": [
+        "get-on-board",
+        "laborum-cl",
+        "ct-cl"
+      ]
+    }
+  ],
+  "portales_transversales": [
+    "linkedin",
+    "torre",
+    "workana",
+    "wwr",
+    "remote-ok",
+    "wellfound",
+    "himalayas",
+    "yc",
+    "jobgether"
+  ],
+  "portales": [
+    {
+      "id": "get-on-board",
+      "nombre": "Get on Board",
+      "tipo": "tecnologia",
+      "prioridad": "alta",
+      "url": "https://www.getonbrd.com/jobs/programming",
+      "url_complementaria": "https://www.getonbrd.com/jobs-spanish",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "CO",
+        "PE",
+        "AR",
+        "CL",
+        "GT",
+        "HN"
+      ],
+      "alcance": "latam",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "LATAM; cada vacante indica los países habilitados. También tiene categoría Desarrollo Mobile.",
+      "consulta_auditada": "API pública",
+      "fuente_auditoria": "https://www.getonbrd.com/api-doc"
+    },
+    {
+      "id": "hireline-mx",
+      "nombre": "Hireline",
+      "tipo": "tecnologia",
+      "prioridad": "alta",
+      "url": "https://hireline.io/mx/empleos?l=home-office",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Especializado en TI; el enlace abre su filtro de home office.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "occ-mx",
+      "nombre": "OCC",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.occ.com.mx/empleos-por-categoria",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "En Informática/TI, busca «remoto», «home office», Kotlin o Android.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "ct-mx",
+      "nombre": "Computrabajo México",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://mx.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca desarrollo de software y confirma que el anuncio sea remoto, no híbrido.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "indeed-mx",
+      "nombre": "Indeed México",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://mx.indeed.com/jobs?q=desarrollador+remoto",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Búsqueda directa de desarrollador remoto; mezcla anuncios de empresas y agregados.",
+      "consulta_auditada": "Integración de publicación para socios; no búsqueda pública verificada",
+      "fuente_auditoria": "https://docs.indeed.com/job-sync-api"
+    },
+    {
+      "id": "devengine",
+      "nombre": "DevEngine",
+      "tipo": "reclutamiento_tecnologico",
+      "prioridad": "alta",
+      "url": "https://devengine.ca/jobs",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "US",
+        "CA"
+      ],
+      "alcance": "norteamerica_con_vacantes_latam",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Empresas de EE. UU. y Canadá; prioriza publicaciones Remote - LATAM y verifica México. Inglés normalmente necesario.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "dice",
+      "nombre": "Dice",
+      "tipo": "tecnologia",
+      "prioridad": "media",
+      "url": "https://www.dice.com/jobs",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "US"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Usa el filtro remoto; gran parte del mercado se restringe a EE. UU.",
+      "consulta_auditada": "MCP público de búsqueda (estado indicado en la app)",
+      "fuente_auditoria": "https://www.dice.com/mcp-server"
+    },
+    {
+      "id": "builtin",
+      "nombre": "Built In",
+      "tipo": "tecnologia",
+      "prioridad": "media",
+      "url": "https://builtin.com/jobs/remote",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "US"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Sección de tecnología remota; no confundir Remote con contratación internacional.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada; integraciones para empleadores"
+    },
+    {
+      "id": "job-bank-ca",
+      "nombre": "Job Bank",
+      "tipo": "gubernamental",
+      "prioridad": "complementaria",
+      "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=Software+Engineer",
+      "url_complementaria": "https://www.jobbank.gc.ca/trouverunemploi/candidats-etrangers",
+      "idiomas_orientativos": [
+        "en",
+        "fr"
+      ],
+      "mercados_objetivo": [
+        "CA"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Portal oficial de Canadá. Candidato internacional no equivale a empleo remoto desde México.",
+      "consulta_auditada": "Sindicación institucional; no API pública de búsqueda verificada",
+      "fuente_auditoria": "https://www.jobbank.gc.ca/"
+    },
+    {
+      "id": "indeed-ca",
+      "nombre": "Indeed Canadá",
+      "tipo": "generalista",
+      "prioridad": "complementaria",
+      "url": "https://ca.indeed.com/jobs?q=remote+software+developer",
+      "idiomas_orientativos": [
+        "en",
+        "fr"
+      ],
+      "mercados_objetivo": [
+        "CA"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Muchas publicaciones remotas piden vivir en Canadá; revisa también el idioma.",
+      "consulta_auditada": "Integración de publicación para socios; no búsqueda pública verificada",
+      "fuente_auditoria": "https://docs.indeed.com/job-sync-api"
+    },
+    {
+      "id": "tecnoempleo",
+      "nombre": "Tecnoempleo",
+      "tipo": "tecnologia",
+      "prioridad": "alta",
+      "url": "https://www.tecnoempleo.com/",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "ES"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Especializado en informática y telecomunicaciones; busca Teletrabajo y valida contratación desde México.",
+      "consulta_auditada": "RSS documentado; sin feed de búsqueda validado",
+      "fuente_auditoria": "https://www.tecnoempleo.com/ofertas-empleo-rss.php"
+    },
+    {
+      "id": "infojobs-es",
+      "nombre": "InfoJobs España",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.infojobs.net/ofertas-trabajo/informatica-telecomunicaciones/programacion/",
+      "url_complementaria": "https://www.infojobs.net/ofertas-trabajo/-remoto",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "ES"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Cruza programación y teletrabajo; muchos anuncios requieren residencia en España.",
+      "consulta_auditada": "API de consulta con credenciales",
+      "fuente_auditoria": "https://developer.infojobs.net/documentation/operation/offer-list-9.xhtml"
+    },
+    {
+      "id": "manfred",
+      "nombre": "Manfred",
+      "tipo": "tecnologia",
+      "prioridad": "alta",
+      "url": "https://www.getmanfred.com/ofertas-empleo",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "ES"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Bolsa tecnológica; revisa la modalidad y la ubicación permitida de cada anuncio.",
+      "consulta_auditada": "Archivo oficial de vacantes, sin feed activo validado",
+      "fuente_auditoria": "https://www.getmanfred.com/ofertas-empleo"
+    },
+    {
+      "id": "elempleo-co",
+      "nombre": "elempleo.com Colombia",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.elempleo.com/co",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "CO"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca desarrollo, sistemas o tecnología junto con teletrabajo.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "ct-co",
+      "nombre": "Computrabajo Colombia",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://co.computrabajo.com/trabajo-de-desarrollador-en-remoto",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "CO"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Búsqueda directa; valida si pide residencia en Colombia.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "ct-pe",
+      "nombre": "Computrabajo Perú",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://pe.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "PE"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca «programador remoto» o «desarrollador remoto».",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "bumeran-pe",
+      "nombre": "Bumeran Perú",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.bumeran.com.pe/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "PE"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca Tecnología/Sistemas y revisa modalidad.",
+      "consulta_auditada": "Sin búsqueda pública verificada; HiringRoom es un ATS distinto"
+    },
+    {
+      "id": "laborum-pe",
+      "nombre": "Laborum Perú",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.laborum.pe/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "PE"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Revisa la categoría Tecnología e Informática y la etiqueta remoto.",
+      "consulta_auditada": "Sin búsqueda pública verificada; HiringRoom es un ATS distinto"
+    },
+    {
+      "id": "bumeran-ar",
+      "nombre": "Bumeran Argentina",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.bumeran.com.ar/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "AR"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca Tecnología/Sistemas y confirma si la nómina local es requisito.",
+      "consulta_auditada": "Sin búsqueda pública verificada; HiringRoom es un ATS distinto"
+    },
+    {
+      "id": "zonajobs-ar",
+      "nombre": "ZonaJobs",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.zonajobs.com.ar/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "AR"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Complemento local; revisa duplicados con otros portales argentinos.",
+      "consulta_auditada": "Sin búsqueda pública verificada; HiringRoom es un ATS distinto"
+    },
+    {
+      "id": "ct-ar",
+      "nombre": "Computrabajo Argentina",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://ar.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "AR"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca software remoto y revisa país de contratación.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "laborum-cl",
+      "nombre": "Laborum Chile",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.laborum.cl/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "CL"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca Tecnología/Informática y comprueba si el remoto es nacional.",
+      "consulta_auditada": "Sin búsqueda pública verificada; HiringRoom es un ATS distinto"
+    },
+    {
+      "id": "ct-cl",
+      "nombre": "Computrabajo Chile",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://cl.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "CL"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca programador, TI o desarrollador remoto; confirma modalidad y país.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "tecoloco-hn",
+      "nombre": "Tecoloco Honduras",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.tecoloco.com.hn/empleo/informatica",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "HN"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Sección de Informática. Útil para empresas locales aunque no todo es remoto.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "ct-hn",
+      "nombre": "Computrabajo Honduras",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://hn.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "HN"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Combina informática o desarrollador con remoto; úsalo como complemento de los portales LATAM.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "tecoloco-gt",
+      "nombre": "Tecoloco Guatemala",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://www.tecoloco.com.gt/empleo/informatica",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "GT"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Sección de Informática; valida si la modalidad remota aplica desde México.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "ct-gt",
+      "nombre": "Computrabajo Guatemala",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://gt.computrabajo.com/",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "GT"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Fuente local; revisa modalidades y residencia vacante por vacante.",
+      "consulta_auditada": "Integración de empleadores / ATS; no búsqueda pública verificada",
+      "fuente_auditoria": "https://www.pandape.com/faq/pandape-se-integra-con-computrabajo-y-occ/"
+    },
+    {
+      "id": "transdoc-gt",
+      "nombre": "Transdoc",
+      "tipo": "generalista",
+      "prioridad": "media",
+      "url": "https://transdoc.com/trabajos/departamento/Guatemala/informaticainternet/1/4",
+      "url_complementaria": "https://transdoc.com/trabajos",
+      "idiomas_orientativos": [
+        "es"
+      ],
+      "mercados_objetivo": [
+        "GT"
+      ],
+      "alcance": "nacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Bolsa guatemalteca con sección de Informática/Internet; no es exclusivamente remota.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "linkedin",
+      "nombre": "LinkedIn Jobs",
+      "tipo": "generalista",
+      "prioridad": "alta",
+      "url": "https://www.linkedin.com/jobs",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Filtra Remoto y usa México / América Latina como ubicación. Agrega términos en español e inglés por separado.",
+      "consulta_auditada": "Publicación y ATS restringidos a socios; no búsqueda pública verificada",
+      "fuente_auditoria": "https://learn.microsoft.com/en-us/linkedin/talent/job-postings/api/overview"
+    },
+    {
+      "id": "torre",
+      "nombre": "Torre",
+      "tipo": "generalista",
+      "prioridad": "alta",
+      "url": "https://torre.ai/",
+      "idiomas_orientativos": [
+        "es",
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Combina Remote, LATAM y el rol. Verifica los países habilitados en el anuncio.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "workana",
+      "nombre": "Workana",
+      "tipo": "freelance",
+      "prioridad": "alta",
+      "url": "https://www.workana.com/jobs?category=it-programming",
+      "idiomas_orientativos": [
+        "es",
+        "en",
+        "pt"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Proyectos freelance de TI y programación, no necesariamente empleo por nómina.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "wwr",
+      "nombre": "We Work Remotely",
+      "tipo": "remoto",
+      "prioridad": "alta",
+      "url": "https://weworkremotely.com/categories/remote-programming-jobs",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Busca Anywhere in the World o una región que incluya México.",
+      "consulta_auditada": "RSS público (archivo de enlaces, no espejo)",
+      "fuente_auditoria": "https://weworkremotely.com/remote-job-rss-feed"
+    },
+    {
+      "id": "remote-ok",
+      "nombre": "Remote OK",
+      "tipo": "remoto",
+      "prioridad": "alta",
+      "url": "https://remoteok.com/",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Filtra por Developer y Worldwide o LATAM cuando esté disponible.",
+      "consulta_auditada": "API pública",
+      "fuente_auditoria": "https://remoteok.com/faq"
+    },
+    {
+      "id": "wellfound",
+      "nombre": "Wellfound",
+      "tipo": "startups",
+      "prioridad": "alta",
+      "url": "https://wellfound.com/jobs",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Filtra remoto y verifica la sección de países o lugares desde donde contrata la startup.",
+      "consulta_auditada": "Integración de ATS; no búsqueda pública verificada"
+    },
+    {
+      "id": "himalayas",
+      "nombre": "Himalayas",
+      "tipo": "remoto",
+      "prioridad": "alta",
+      "url": "https://himalayas.app/jobs/countries/mexico",
+      "url_complementaria": "https://himalayas.app/jobs/countries/mexico/android-engineer",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "El enlace principal filtra remotos para México; hay búsquedas específicas por rol.",
+      "consulta_auditada": "API pública",
+      "fuente_auditoria": "https://himalayas.app/docs/remote-jobs-api"
+    },
+    {
+      "id": "yc",
+      "nombre": "Y Combinator Jobs",
+      "tipo": "startups",
+      "prioridad": "complementaria",
+      "url": "https://www.ycombinator.com/jobs",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Útil para ingeniería en startups; muchas vacantes se limitan a EE. UU. u otras jurisdicciones.",
+      "consulta_auditada": "Sin API pública de búsqueda verificada"
+    },
+    {
+      "id": "jobgether",
+      "nombre": "Jobgether",
+      "tipo": "remoto",
+      "prioridad": "media",
+      "url": "https://www.jobgether.com/",
+      "idiomas_orientativos": [
+        "en"
+      ],
+      "mercados_objetivo": [
+        "MX",
+        "US",
+        "CA",
+        "ES",
+        "CO",
+        "PE",
+        "AR",
+        "HN",
+        "GT",
+        "CL"
+      ],
+      "alcance": "internacional",
+      "elegibilidad_desde_mexico": "verificar_por_vacante",
+      "nota": "Agrega puestos remotos; contrasta vigencia, país elegible y requisitos con el anuncio original.",
+      "consulta_auditada": "API pública",
+      "fuente_auditoria": "https://jobgether.com/developers"
+    },
+    {
+      "id": "remotive",
+      "nombre": "Remotive",
+      "url": "https://remotive.com/remote-jobs",
+      "nota": "Integración remota con enlace original; revisa país y requisitos.",
+      "consulta_auditada": "API pública",
+      "fuente_auditoria": "https://remotive.com/remote-jobs/api"
+    },
+    {
+      "id": "talentosy",
+      "nombre": "Talentosy",
+      "tipo": "generalista",
+      "url": "https://talentosy.com/jobs/",
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "nota": "Fuente mexicana: remoto, híbrido y presencial.",
+      "consulta_auditada": "API pública de México",
+      "fuente_auditoria": "https://talentosy.com/developers/"
+    },
+    {
+      "id": "smart-ikea-mx",
+      "nombre": "IKEA México (Ikano Retail)",
+      "tipo": "empleador",
+      "url": "https://jobs.smartrecruiters.com/IkanoRetail",
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "integracion": {
+        "tipo": "smart-recruiters",
+        "board": "IkanoRetail",
+        "pais": "mx"
+      },
+      "nota": "Bolsa pública del empleador. Conserva el enlace directo de cada oferta.",
+      "consulta_auditada": "API pública de empleador",
+      "fuente_auditoria": "https://developers.smartrecruiters.com/reference/v1listpostings"
+    },
+    {
+      "id": "smart-walmart-mx",
+      "nombre": "Walmart México",
+      "tipo": "empleador",
+      "url": "https://jobs.smartrecruiters.com/WalmartInc",
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "integracion": {
+        "tipo": "smart-recruiters",
+        "board": "WalmartInc",
+        "pais": "mx"
+      },
+      "nota": "Bolsa pública del empleador. Conserva el enlace directo de cada oferta.",
+      "consulta_auditada": "API pública de empleador",
+      "fuente_auditoria": "https://developers.smartrecruiters.com/reference/v1listpostings"
+    },
+    {
+      "id": "smart-bosch-mx",
+      "nombre": "Bosch México",
+      "tipo": "empleador",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup",
+      "mercados_objetivo": [
+        "MX"
+      ],
+      "integracion": {
+        "tipo": "smart-recruiters",
+        "board": "BoschGroup",
+        "pais": "mx"
+      },
+      "nota": "Bolsa pública del empleador. Conserva el enlace directo de cada oferta.",
+      "consulta_auditada": "API pública de empleador",
+      "fuente_auditoria": "https://developers.smartrecruiters.com/reference/v1listpostings"
+    }
+  ]
+}
