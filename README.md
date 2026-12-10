@@ -1,4 +1,4 @@
-# Radar de Empleo v0.2 · IRIsoft
+# Radar de Empleo · IRIsoft
 
 Flutter + Material 3 adaptable y modo oscuro. Hive CE conserva el historial y los borradores en el equipo. No usa aplicaciones externas para buscar en fuentes integradas, ni llama a ChatGPT o a una API de IA al buscar.
 
@@ -24,12 +24,12 @@ En **Preparar CV** puedes pegar logros reales, reordenarlos según la vacante y 
 
 ## Portales
 
-En **Portales → Vincular JSON**, elige `../portales_empleo_ti.json`. macOS lo relee en cada búsqueda; en iOS se importa una copia. Si no se puede leer el original, Radar avisa y conserva la última copia válida.
+En **Portales → Vincular JSON**, elige tu catálogo JSON (puedes usar [el catálogo incluido](assets/portales_empleo_ti.json) como punto de partida). macOS lo relee en cada búsqueda; en iOS se importa una copia. Si no se puede leer el original, Radar avisa y conserva la última copia válida.
 
 La auditoría de cada portal está en [PORTALES_API.md](PORTALES_API.md). Sólo se automatizan fuentes públicas verificadas. En API de empleador se consulta su propia bolsa y no un índice universal. Los portales restringidos o sin acceso verificado permanecen en el catálogo, pero no se consultan a escondidas. No es un escaneo exhaustivo: cada API pagina o limita los resultados y puede no cubrir un oficio o empresa.
 
 - Un portal manual requiere `id`, `nombre` y `url` HTTPS.
-- Para un proveedor conocido, usa `integracion.tipo`: `himalayas`, `remotive`, `get-on-board`, `wwr`, `remote-ok`, `jobgether` `talentosy` o `dice`.
+- Para un proveedor conocido, usa `integracion.tipo`: `himalayas`, `remotive`, `get-on-board`, `wwr`, `remote-ok`, `jobgether`, `talentosy` o `dice`.
 - Para `smart-recruiters` o `greenhouse`, añade `integracion.board` con el identificador oficial de la empresa; SmartRecruiters acepta `integracion.pais` ISO, por ejemplo `mx`. Sólo se solicitan vacantes públicas.
 - El uso de llaves comerciales o conectores pagos no se habilitó. No se enviaron CVs ni postulaciones.
 
@@ -40,3 +40,23 @@ Probado con Flutter 3.50 y Dart 3.14. Ejecuta `flutter pub get`, `flutter analyz
 En macOS: `flutter build macos --release` y `bash tool/package_macos.sh`. El segundo paso vuelve a sellar el framework y firma la copia local ad hoc; no desactiva controles del equipo. La distribución pública y TestFlight requieren firma de desarrollador. La instalación y las notificaciones en iPhone no forman parte de esta revisión.
 
 Referencias visuales: [Flutter adaptativo](https://docs.flutter.dev/ui/adaptive-responsive/general), [tablero de Huntr](https://help.huntr.co/en/articles/13413245-the-job-board), [materiales de Apple](https://developer.apple.com/design/human-interface-guidelines/materials).
+
+## Empezar
+
+```sh
+git clone https://github.com/israis007/radar-empleo.git
+cd radar-empleo
+flutter pub get
+flutter devices
+flutter run -d <id-del-dispositivo>
+```
+
+Necesitas Flutter y el SDK de la plataforma elegida. Para Android, inicia un emulador o conecta un dispositivo. Para macOS o iOS, instala Xcode. Esta versión no incluye publicación en tiendas ni notificaciones push.
+
+## Contribuciones y licencia
+
+Consulta la [guía de contribución](CONTRIBUTING.md), la [arquitectura y cómo agregar conectores](docs/ARQUITECTURA.md) y la [licencia Apache 2.0](LICENSE). La licencia cubre el código del proyecto; las vacantes, marcas y datos de terceros siguen bajo sus propias condiciones.
+
+## Créditos de IA
+
+La implementación inicial y parte de la documentación se generaron con asistencia de IA de OpenAI (Ikaros y Codex), a partir de la idea y los requisitos de Israel / IRIsoft. Radar no necesita una suscripción ni una clave de IA para buscar vacantes.
